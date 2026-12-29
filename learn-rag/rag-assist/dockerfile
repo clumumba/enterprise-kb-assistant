@@ -23,7 +23,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 COPY --from=builder /install /usr/local
 COPY . .
 
-RUN useradd --create-home appuser \
+RUN mkdir -p /app/chromadb \
+    && useradd --create-home appuser \
     && chown -R appuser:appuser /app
 
 USER appuser
