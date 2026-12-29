@@ -1,0 +1,14 @@
+ipykernel
+python-dotenv
+tiktoken
+chromadb
+
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain-chroma
+ollama
+fastapi[standard]
+uvicorn
+pytest
