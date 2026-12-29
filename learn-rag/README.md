@@ -1,4 +1,4 @@
-# RAG Assistant
+# Enterprise - KnowledgeBase - Assistant
 
 A document-grounded assistant using LangChain, Chroma, Ollama and FastAPI. It retrieves relevant company documents and generates answers with source citations.
 
