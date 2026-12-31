@@ -9,7 +9,7 @@ project_root = Path(__file__).resolve().parents[1]
 load_dotenv(project_root / ".env")
 
 embed_model = os.getenv("EMBED_MODEL")
-base_url = os.getenv("BASE_URL")
+base_url = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
 if not embed_model:
     raise ValueError("EMBED_MODEL environment variable is not set")
 

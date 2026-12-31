@@ -28,4 +28,4 @@ chroma_db/
 Thumbs.db
 
 # Local RAG source documents
-/learn-rag/data/
+/data/

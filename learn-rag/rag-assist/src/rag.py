@@ -1,10 +1,11 @@
+import os
 from langchain_ollama import OllamaLLM
 from .vectore import VectorStore
 
 llm = OllamaLLM(
-    model="llama3.2",
+    model=os.getenv("OLLAMA_MODEL", "llama3.2"),
     temperature=0.7,
-    base_url="http://localhost:11434"
+    base_url=os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
 )
 
 
